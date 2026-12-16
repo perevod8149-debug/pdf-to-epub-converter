@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>ABTOOLS</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>ABTOOLS</Company_Name>
+    <Company_Country>Ukraine</Company_Country>
+    <Company_WebSite_URL>https://getabtools.com/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_Email>support@getabtools.com</Author_Email>
+      <Contact_Email>support@getabtools.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email>support@getabtools.com</Sales_Email>
+      <Support_Email>support@getabtools.com</Support_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Extract Images from PDF - Scanned Books</Program_Name>
+    <Program_Version>0.5.85.10</Program_Version>
+    <Program_Cost_Dollars>24.99</Program_Cost_Dollars>
+    <Program_Type>Shareware</Program_Type>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Win10 x64,Win11 x64</Program_OS_Support>
+    <Program_Specific_Category>PDF Tools</Program_Specific_Category>
+    <Program_Category_Class>Graphic Apps::Converters &amp; Optimizers</Program_Category_Class>
+    <Program_System_Requirements>Windows 10 x64 build 19041 or later, or Windows 11 x64. Internet required for download and license activation.</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>132875333</File_Size_Bytes>
+      <File_Size_K>129761</File_Size_K>
+      <File_Size_MB>126.72</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>Y</Has_Expire_Info>
+      <Expire_Count>15</Expire_Count>
+      <Expire_Other_Info>The trial includes 15 watermarked exports. A one-time purchase unlocks unlimited exports without watermarks.</Expire_Other_Info>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>PDF,image extraction,scanned books,magazines,illustrations,photos,PNG,JPG,Windows</Keywords>
+      <Char_Desc_45>Extract pictures from scanned PDF books</Char_Desc_45>
+      <Char_Desc_80>Save photos and illustrations from scanned PDF books as PNG or JPG.</Char_Desc_80>
+      <Char_Desc_250>Find photos and illustrations in scanned PDF books and magazines. Preview and save selected pictures as PNG or JPG on your PC.</Char_Desc_250>
+      <Char_Desc_450>Find photos and illustrations in scanned PDF books and magazines. Preview and save selected pictures as PNG or JPG on your PC. Extract embedded images or let Classic or AI mode find individual pictures on scanned pages. Draw a box around any part of a page to save just that area. PDF processing runs locally on Windows. The trial includes 15 watermarked exports. A one-time payment of $24.99 unlocks unlimited exports without watermarks.</Char_Desc_450>
+      <Char_Desc_2000>Find photos and illustrations in scanned PDF books and magazines. Preview and save selected pictures as PNG or JPG on your PC. Extract embedded images or let Classic or AI mode find individual pictures on scanned pages. Draw a box around any part of a page to save just that area. PDF processing runs locally on Windows. The trial includes 15 watermarked exports. A one-time payment of $24.99 unlocks unlimited exports without watermarks. Open a PDF, choose Find pictures, then select the images you want in the gallery. You can also save complete pages. To download the installer, review the Microsoft Visual C++ Runtime terms on the official download page.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://pdftoepubconverter.com/extract-images-from-pdf/</Application_Info_URL>
+      <Application_Order_URL>https://pdftoepubconverter.com/extract-images-from-pdf/</Application_Order_URL>
+      <Application_Screenshot_URL>https://pdftoepubconverter.com/extract-images-from-pdf/assets/dogs-of-all-nations-export-confirmation.png</Application_Screenshot_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/perevod8149-debug/pdf-to-epub-converter/main/pad/extract-images-from-pdf.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://pdftoepubconverter.com/extract-images-from-pdf/#download</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Link to the official product page. The download requires acceptance of the Microsoft Visual C++ Runtime terms. Do not mirror or redistribute the installer.</Distribution_Permissions>
+  </Permissions>
+</XML_DIZ_INFO>
