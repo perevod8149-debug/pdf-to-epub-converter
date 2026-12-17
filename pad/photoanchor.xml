@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>ABTOOLS</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>ABTOOLS</Company_Name>
+    <Company_Country>Ukraine</Company_Country>
+    <Company_WebSite_URL>https://getabtools.com/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_Email>support@getabtools.com</Author_Email>
+      <Contact_Email>support@getabtools.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email>support@getabtools.com</Sales_Email>
+      <Support_Email>support@getabtools.com</Support_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>PhotoAnchor</Program_Name>
+    <Program_Version>0.1.1</Program_Version>
+    <Program_Release_Month>10</Program_Release_Month>
+    <Program_Release_Day>12</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>9.99</Program_Cost_Dollars>
+    <Program_Type>Shareware</Program_Type>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Windows 10 x64, Windows 11 x64</Program_OS_Support>
+    <Program_Specific_Category>Image Annotation</Program_Specific_Category>
+    <Program_Category_Class>Graphic Apps::Other</Program_Category_Class>
+    <Program_System_Requirements>Windows 10 x64, Windows 11 x64</Program_System_Requirements>
+    <Expire_Info>
+      <Has_Expire_Info>Y</Has_Expire_Info>
+      <Expire_Count>5</Expire_Count>
+      <Expire_Other_Info>Try 5 unique images with unlimited markers. Reopen those images at any time. A one-time $9.99 purchase unlocks unlimited photos.</Expire_Other_Info>
+    </Expire_Info>
+    <File_Info>
+      <File_Size_Bytes>3822143</File_Size_Bytes>
+      <File_Size_K>3733</File_Size_K>
+      <File_Size_MB>3.65</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>photo annotation,markers,notes,diagram,scan,Windows</Keywords>
+      <Char_Desc_45>Add numbered notes to photos</Char_Desc_45>
+      <Char_Desc_80>Place numbered markers on photos, scans and diagrams and link them to notes.</Char_Desc_80>
+      <Char_Desc_250>Place numbered markers on photos, scans and diagrams and link them to notes. Try 5 unique images with unlimited markers. Reopen those images at any time. A one-time $9.99 purchase unlocks unlimited photos.</Char_Desc_250>
+      <Char_Desc_450>Place numbered markers on photos, scans and diagrams and link them to notes. Try 5 unique images with unlimited markers. Reopen those images at any time. A one-time $9.99 purchase unlocks unlimited photos.</Char_Desc_450>
+      <Char_Desc_2000>Place numbered markers on photos, scans and diagrams and link them to notes. Try 5 unique images with unlimited markers. Reopen those images at any time. A one-time $9.99 purchase unlocks unlimited photos.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://noteanchor.app/photoanchor</Application_Info_URL>
+      <Application_Order_URL>https://noteanchor.app/photoanchor</Application_Order_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/perevod8149-debug/pdf-to-epub-converter/main/pad/photoanchor.xml</Application_XML_File_URL>
+      <Application_Icon_URL>https://store-images.s-microsoft.com/image/apps.44502.13650924400752670.bdb3c911-b960-4107-bd8e-8e005ec7a21f.dc1a4599-45e7-435a-9d29-ef6dac161300?w=256&amp;h=256</Application_Icon_URL>
+      <Application_Screenshot_URL>https://noteanchor.app/assets/photoanchor/photoanchor-example-vintage-postcard-front.png</Application_Screenshot_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://noteanchor.app/downloads/PhotoAnchor_Trial_0.1.1_x64-setup.exe</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Link to the official product page. No permission to mirror or redistribute the software is granted by this listing.</Distribution_Permissions>
+  </Permissions>
+</XML_DIZ_INFO>
