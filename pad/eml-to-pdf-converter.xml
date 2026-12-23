@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>ABTOOLS</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>ABTOOLS</Company_Name>
+    <Company_Country>Ukraine</Company_Country>
+    <Company_WebSite_URL>https://getabtools.com/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_Email>support@getabtools.com</Author_Email>
+      <Contact_Email>support@getabtools.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email>support@getabtools.com</Sales_Email>
+      <Support_Email>support@getabtools.com</Support_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>EML to PDF Converter</Program_Name>
+    <Program_Version>1.0.0-crt.1</Program_Version>
+    <Program_Release_Month>11</Program_Release_Month>
+    <Program_Release_Day>25</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>12.99</Program_Cost_Dollars>
+    <Program_Type>Shareware</Program_Type>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Windows x64</Program_OS_Support>
+    <Program_Specific_Category>EML to PDF Converter</Program_Specific_Category>
+    <Program_Category_Class>Communications::Other E-Mail Tools</Program_Category_Class>
+    <Program_System_Requirements>Windows x64</Program_System_Requirements>
+    <Expire_Info>
+      <Has_Expire_Info>Y</Has_Expire_Info>
+      <Expire_Count>3</Expire_Count>
+      <Expire_Other_Info>3 successful conversions free. A license costs $12.99.</Expire_Other_Info>
+    </Expire_Info>
+    <File_Info>
+      <File_Size_Bytes>59303307</File_Size_Bytes>
+      <File_Size_K>57913</File_Size_K>
+      <File_Size_MB>56.56</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>EML,to,PDF,Converter</Keywords>
+      <Char_Desc_45>Convert EML email files to PDF in batches.</Char_Desc_45>
+      <Char_Desc_80>Convert EML email files to PDF in batches.</Char_Desc_80>
+      <Char_Desc_250>Convert EML email files to PDF in batches. Select saved EML messages or folders and convert them locally on Windows. Try 3 successful conversions free. A license costs $12.99.</Char_Desc_250>
+      <Char_Desc_450>Convert EML email files to PDF in batches. Select saved EML messages or folders and convert them locally on Windows. Try 3 successful conversions free. A license costs $12.99.</Char_Desc_450>
+      <Char_Desc_2000>Convert EML email files to PDF in batches. Select saved EML messages or folders and convert them locally on Windows. Try 3 successful conversions free. A license costs $12.99.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://getabtools.com/eml-to-pdf/</Application_Info_URL>
+      <Application_Order_URL>https://getabtools.com/eml-to-pdf/</Application_Order_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/perevod8149-debug/pdf-to-epub-converter/main/pad/eml-to-pdf-converter.xml</Application_XML_File_URL>
+      <Application_Icon_URL>https://store-images.s-microsoft.com/image/apps.53560.13737241089682010.c5a61729-3b32-4c11-9f93-c04b2ad0cf6c.b1025412-c783-4496-8e18-3e4fbcb86a3f?w=256&amp;h=256</Application_Icon_URL>
+      <Application_Screenshot_URL>https://getabtools.com/assets/product-screenshots/eml-to-pdf-converter.png</Application_Screenshot_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://downloads.getabtools.com/releases/eml-to-pdf/1.0.0-crt.1/EML-to-PDF-Converter-1.0.0-crt.1-x64.zip</Primary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Link to the official product page. This entry does not grant redistribution rights.</Distribution_Permissions>
+  </Permissions>
+</XML_DIZ_INFO>
